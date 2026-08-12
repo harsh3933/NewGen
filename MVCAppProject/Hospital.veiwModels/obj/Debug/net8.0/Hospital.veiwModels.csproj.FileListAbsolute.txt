@@ -1,0 +1,11 @@
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\bin\Debug\net8.0\Hospital.veiwModels.deps.json
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\bin\Debug\net8.0\Hospital.veiwModels.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\bin\Debug\net8.0\Hospital.veiwModels.pdb
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\refint\Hospital.veiwModels.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\Hospital.veiwModels.pdb
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital.veiwModels\obj\Debug\net8.0\ref\Hospital.veiwModels.dll

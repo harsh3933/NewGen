@@ -1,0 +1,11 @@
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\bin\Debug\net8.0\Hospital_Services.deps.json
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\bin\Debug\net8.0\Hospital_Services.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\bin\Debug\net8.0\Hospital_Services.pdb
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\refint\Hospital_Services.dll
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\Hospital_Services.pdb
+C:\Users\Admin\OneDrive\Desktop\Projects\MVCAppProject\Hospital_Services\obj\Debug\net8.0\ref\Hospital_Services.dll

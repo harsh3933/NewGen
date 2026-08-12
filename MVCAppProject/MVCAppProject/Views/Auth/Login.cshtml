@@ -1,0 +1,41 @@
+﻿<div style="color:gray">@TempData["success"]</div>
+<div style="color:red">@ViewBag.ErrorMessage</div>
+<div style="color:gray">@ViewBag.SuccessMessage</div>
+<div class="container mt-5" >
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+
+          
+
+            <div class="card shadow p-4">
+                <h3 class="text-center mb-4">Login</h3>
+
+                <form asp-action="LoginUser" method="post">
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" name="Email" class="form-control" placeholder="Enter Email" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="Password" class="form-control" placeholder="Enter Password" />
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">
+                            Login
+                        </button>
+                    </div>
+                    <br />
+                    New Users : <a asp-action="Register"> Register Here </a>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@* New Users : <a href="/Auth/Register"> Register Here </a> *@
+

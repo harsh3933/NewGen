@@ -1,0 +1,43 @@
+﻿@using MVCAppProject.Dto
+@model UserDto
+
+<div style="color:red">@TempData["error"]</div>
+<div style="color:red">@TempData["Fill"]</div>
+
+<div class="container mt-5">
+    <div class="row justify-content-center"> 
+        <div class="col-md-5">
+
+            <div class="card shadow p-4">
+                <h3 class="text-center mb-4">Registration</h3>
+
+                <form asp-action="CreateUser">
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" class="form-control" name="username" asp-for="Username" placeholder="Enter Username">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" name="email" asp-for="Email" placeholder="Enter Email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" name="password" asp-for="Password" placeholder="Enter Password">
+                    </div>
+
+                    <div class="d-grid">
+                        <input type="submit" class="btn btn-success" value="Submit">
+
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+Going To Login Page : <a asp-action="Login">Login Page</a>
